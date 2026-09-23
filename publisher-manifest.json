@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "86a5bef074a844c30c38939f",
+  "owner": "jichangl1",
+  "repo": "page-8715d839f5bc9324e4d0e3ee",
+  "title": "狼塔",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8715d839f5bc9324e4d0e3ee",
+      "a": "狼塔",
+      "b": "2027官方最新地址导航",
+      "entity": "狼塔",
+      "brand": "狼塔",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "abc14463183b8124ede8be06e6f3ff0b5817671495464217e6343808c01f7a06",
+      "content": {
+        "primary_entity": "狼塔",
+        "keyword1": "狼塔",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择客户端，再导入订阅配置。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "先确定使用设备与流量需求，再选择匹配的狼塔套餐。",
+          "AI_CLOSING_TITLE": "选择适合的套餐",
+          "AI_DESCRIPTION": "，狼塔提供基础版、旗舰版与团队版三档套餐，分别覆盖每月 100GB、300GB 与 1000GB 流量，支持 3 台、5 台与 20 台设备同时在线，用户可根据日常设备数量与流媒体、游戏加速需求进行选择。",
+          "AI_FEATURES_INTRO": "从设备数量、流量用量与订阅周期三个角度判断套餐匹配度。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版适合 1 至 3 台设备，每月 100GB 流量可满足常规浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版提供 300GB 流量与 5 台设备在线，适合多设备用户与流媒体需求。",
+          "AI_FEATURE_TEXT_3": "团队版支持 20 台设备与 1000GB 流量，适合多人共用或小型团队场景。",
+          "AI_FEATURE_TITLE_1": "按设备数量选",
+          "AI_FEATURE_TITLE_2": "按流量需求选",
+          "AI_FEATURE_TITLE_3": "按使用人数选",
+          "AI_GUIDE_INTRO": "从选择套餐到完成订阅配置的三步流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "狼塔提供基础版、旗舰版与团队版三档海外加速套餐，分别对应不同流量与设备数量，用户可按实际使用场景选择，并依据客户端文档完成订阅配置。",
+          "AI_HERO_SUBTITLE": "狼塔海外加速器套餐选择",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版每月 300GB，支持 5 台设备",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB，支持 20 台设备",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，年付 ¥150；旗舰版 ¥35/月，年付 ¥350；团队版 ¥85/月，年付 ¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求，在基础版、旗舰版与团队版之间选择。",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的设备数量与线路类型，匹配日常使用场景。",
+          "AI_STEP_TEXT_3": "按照对应客户端文档导入订阅配置，完成连接设置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "狼塔套餐对比与选择",
+          "AI_FAQ_ANSWER_1": "狼塔基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。手机、电脑和平板可分别安装客户端后同时连接，超出数量可升级更高版本。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。日常浏览和视频建议 100GB 起步，多设备同时看流媒体可选择旗舰版或团队版。",
+          "AI_FAQ_ANSWER_3": "基础版月付 ¥15、年付 ¥150；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。长期使用选择按年付费，平均每月成本更低。",
+          "AI_FAQ_ANSWER_4": "旗舰版包含全节点原生流媒体解锁和 IPLC 专线游戏加速优化，适合对视频清晰度和游戏延迟有要求的用户；团队版提供 VIP 专属高带宽节点和企业定制路由。",
+          "AI_FAQ_ANSWER_5": "狼塔订阅链接可在 Clash、Shadowrocket、v2rayNG 等客户端导入，导入后更新节点即可连接。设备系统版本过低时，请先升级系统再安装对应客户端。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "狼塔一个账号可以同时几台设备使用？",
+          "AI_FAQ_QUESTION_2": "不同套餐的每月流量分别是多少？",
+          "AI_FAQ_QUESTION_3": "月付和年付的价格相差多少？",
+          "AI_FAQ_QUESTION_4": "旗舰版相比基础版多了哪些权益？",
+          "AI_FAQ_QUESTION_5": "订阅链接如何导入常用客户端？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "forlfmw.cn",
+    "host": "forlfmw.cn"
+  },
+  "file_hashes": {
+    "index.html": "93afc0164d9af7972ba1cac3951318cb8afadde9a4476966c77c9983520a1707",
+    "sitemap.xml": "96f2360a922e08d307232a7845be8660440687535142e4e7385060177cf4c669",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "30b4b8e1164dd0ace6ab866a260f08de3afff90e566a7fcafc6d875415c6fecb",
+    "robots.txt": "a05e1c1c57e7abbf3aff60f32017e0753a6ff7c4133fb51bf3d0d9d08cf350ce",
+    "7291112b2c1ad5a07681b2cbc6afb8c6.txt": "e54dec7478ce7c31e4f9bb97d9b6822bcba2bb5d629485e5b27b969b35a4cabc"
+  },
+  "revision": "f7bb06f3d96fb9b301ce1c1a5b2d966bb1d5d384e4af1a9265965039682fe940"
+}
